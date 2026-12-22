@@ -9,7 +9,7 @@ const MAX_CHARACTERS = 160;
 const MIN_CHARACTERS = 1;
 
 const line: string =
-  "It's 3 PM, I'm empty, and I'm texting you from six inches away: refill me before your 4 PM brainstorm is just you blinking at a whiteboard with witnesses.";
+  "It's 3 PM, I'm empty, and yes, I'm texting from six inches away: refill me, or your 4 PM brainstorm is just you blinking at a whiteboard with witnesses.";
 
 function validateMessage(message: string): void {
   const characterCount = [...message].length;
